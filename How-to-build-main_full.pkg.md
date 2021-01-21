@@ -1,3 +1,4 @@
+## First building steps
 - Create folder **BuildParacraftFullPkg**
 - CD **BuildParacraftFullPkg** and Clone https://github.com/tatfook/paracraft_svn
 ```
@@ -43,3 +44,10 @@ start %CD%/../ParaEngineClient.exe mc="true" world="worlds/DesignHouse/test" ope
 - Change the name of main_complete.pkg to main_full.pkg
 
 ![image](https://user-images.githubusercontent.com/5885941/105271271-2bbd0600-5bd2-11eb-9cd9-0b7a37c8a1d1.png)
+
+## Build main_full.pkg again if paracraft_svn source is updated
+- CD **BuildParacraftFullPkg** and git pull
+```
+git pull
+```
+- Run RunCI.bat
