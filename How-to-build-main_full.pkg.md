@@ -25,6 +25,9 @@ git clone https://github.com/tatfook/paracraft_svn .
 ![image](https://user-images.githubusercontent.com/5885941/105268380-14c7e500-5bcd-11eb-805f-8284aef13bd4.png)
 
 - Copy **paracraft_full/**** to **BuildParacraftFullPkg/****
+
+![image](https://user-images.githubusercontent.com/5885941/105270949-9883d080-5bd1-11eb-8c2d-3fac2684d755.png)
+
 - Create file **BuildParacraftFullPkg/bin/RunCI.bat**, the content is:
 ```
 @echo off
