@@ -41,3 +41,5 @@ start %CD%/../ParaEngineClient.exe mc="true" world="worlds/DesignHouse/test" ope
 ![image](https://user-images.githubusercontent.com/5885941/105269762-89038800-5bcf-11eb-9443-aea763580cba.png)
 
 - Change the name of main_complete.pkg to main_full.pkg
+
+![image](https://user-images.githubusercontent.com/5885941/105271271-2bbd0600-5bd2-11eb-9cd9-0b7a37c8a1d1.png)
